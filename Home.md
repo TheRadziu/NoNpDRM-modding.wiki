@@ -35,7 +35,7 @@ To be added
 10. Run and check if mod/game works. If it does, then congratulations. You are done :)
 
 # Saving memory space while using nonpdrm mods
-If you did test the mod and it is working, make sure all modded files in `ux0:/patch/GAMEID` contain full game's data. (have similar file size to the files in `/app/GAMEID`). If they do (in case of undubs for example), simply remove files from `ux0:/app/GAMEID` that have their counterparts in `ux0:/patch/GAMEID`. Vita will always load files in `/patch/` instead of `/app/` if they are present. This applies only to the files that have been modded. 
+If you did test the mod and it is working, make sure all modded files in `ux0:/patch/GAMEID` contain full game's data. (have similar file size to the files in `/app/GAMEID`). If they do (in case of undubs for example), simply remove files from `ux0:/app/GAMEID` that have their counterparts in `ux0:/patch/GAMEID`. Vita will always load files in `/patch/` instead of `/app/` if they are present. This applies only to the files that have been modded.  
 **Keep other files and directories like `eboot.bin`,`/sce_modules/` and `/sce_sys/` in `/app/GAMEID/`**
 
 # Eboot modding
