@@ -15,11 +15,11 @@ NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that
 To be added
 
 # Games with no updates
-1. On your PC or directly on vita create `GAMEID` folder in `ux0:/patch/`  (`ux0:/patch/GAMEID`) 
-2. In that folder create another folder called `sce_sys`(`ux0:/patch/GAMEID/sce_sys`)
+1. On your PC or directly on vita create `GAMEID` directory in `ux0:/patch/`  (`ux0:/patch/GAMEID`) 
+2. In that folder create another directory called `sce_sys`(`ux0:/patch/GAMEID/sce_sys`)
 3. Copy to the `sce_sys` directory `param.sfo` file from `ux0:/app/GAMEID/sce_sys/` 
 4. Now upload all modded files to the `ux0:/patch/GAMEID` directory you just created and prepared.
-5. Run the game and check if mod is working correctly.
+5. Run the game and check if mod is working correctly. That's it.
 
 # Games with updates
 1. Download the latest game update via Live Area and install it.
