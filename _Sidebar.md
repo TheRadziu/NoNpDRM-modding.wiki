@@ -4,7 +4,7 @@
 
 Applying mods to:
 * [Games with no updates](https://github.com/TheRadziu/NoNpDRM-modding/wiki#games-with-no-updates)
-* [Games with update/eboot mods](https://github.com/TheRadziu/NoNpDRM-modding/wiki#games-with-updates)
+* [Games with update](https://github.com/TheRadziu/NoNpDRM-modding/wiki#games-with-updates)
 [Saving memory space](https://github.com/TheRadziu/NoNpDRM-modding/wiki#saving-memory-space-while-using-nonpdrm-mods)
 
 [Eboot modding](https://github.com/TheRadziu/NoNpDRM-modding/wiki#eboot-modding)
