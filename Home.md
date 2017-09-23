@@ -45,4 +45,4 @@ Currently not possible.
 To be added
 
 # Credits and thanks
-* s1cp for the /update/ trick he documented long time ago.
+* s1cp for the /patch/ trick he documented long time ago.
