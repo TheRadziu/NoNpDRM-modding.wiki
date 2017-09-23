@@ -12,8 +12,14 @@ NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that
 * NoNpDRM rip of the game you want to mod (only for games with updates/eboot patching)
 
 # Rules in NoNpDRM modding
+To be added
 
 # Games with no updates
+1. On your PC or directly on vita create `GAMEID` folder in `ux0:/patch/`  (`ux0:/patch/GAMEID`) 
+2. In that folder create another folder called `sce_sys`(`ux0:/patch/GAMEID/sce_sys`)
+3. Copy to the `sce_sys` directory `param.sfo` file from `ux0:/app/GAMEID/sce_sys/` 
+4. Now upload all modded files to the `ux0:/patch/GAMEID` directory you just created and prepared.
+5. Run the game and check if mod is working correctly.
 
 # Games with updates
 1. Download the latest game update via Live Area and install it.
@@ -29,12 +35,14 @@ NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that
 10. Run and check if mod/game works. If it does, then congratulations. You are done :)
 
 # Saving memory space while using nonpdrm mods
-
+If you did test the mod and it is working, make sure all modded files in `ux0:/patch/GAMEID` contain full game's data. (have similar file size to the files in `/app/GAMEID`). If they do (in case of undubs for example), simply remove files from `ux0:/app/GAMEID` that have their counterparts in `ux0:/patch/GAMEID`. Vita will always load files in `/patch/` instead of `/app/` if they are present. This applies only to the files that have been modded. 
+**Keep other files and directories like `eboot.bin`,`/sce_modules/` and `/sce_sys/` in `/app/GAMEID/`**
 
 # Eboot modding
 Currently not possible.
 
 # Useful tools
+To be added
 
 # Credits and thanks
 * s1cp for the /update/ trick he documented long time ago.
