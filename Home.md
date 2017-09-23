@@ -25,7 +25,7 @@ NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that
 6. Remove `/sce_sys/keystone` and `/sce_sys/clearsign` files from the directory you just downloaded on your PC.
 7. Remove `ux0/patch/GAMEID` on your Vita's memory card/microSD card. 
 8. Replace or add modded files (undub or any other kind of mod) in the directory where you downloaded all decrypted files.
-9. Upload the `/gameid` folder back to vita to `ux0:/patch/` so its `ux0:/patch/GAMEID/*.*` again. 
+9. Upload `/gameid/` directory you just modded back to vita to `ux0:/patch/` so its `ux0:/patch/GAMEID/*.*` again. 
 10. Run and check if mod/game works. If it does, then congratulations. You are done :)
 
 # Saving space while using nonpdrm mods
@@ -37,3 +37,4 @@ Currently not possible.
 # Useful tools
 
 # Credits and thanks
+* s1cp for the /update/ trick he documented long time ago.
