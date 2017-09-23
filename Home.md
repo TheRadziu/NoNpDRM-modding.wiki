@@ -28,7 +28,7 @@ NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that
 9. Upload `/gameid/` directory you just modded back to vita to `ux0:/patch/` so its `ux0:/patch/GAMEID/*.*` again. 
 10. Run and check if mod/game works. If it does, then congratulations. You are done :)
 
-# Saving space while using nonpdrm mods
+# Saving memory space while using nonpdrm mods
 
 
 # Eboot modding
