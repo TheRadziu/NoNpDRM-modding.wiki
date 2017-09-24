@@ -27,7 +27,7 @@ To be added
 3. Go to `ux0:/patch/` folder, using dpad select the GAMEID directory of a chosen game you want to mod and press triangle -> more -> Open decrypted.
 4. Press SELECT to open FTP server (switch it under START key if you have USB connection chosen).
 5. Using FTP client on PC, connect to vita, then guide to `ux0:/patch/GAMEID` directory. Make sure you open this folder and download all its contents to PC. 
-5a. After you are done downloading, hex edit the `eboot.bin` file, if it starts with `SCE` then you decrypted files correctly!
+5a. After you are done downloading, hex edit the `eboot.bin` file, if it starts with `SCE` then you decrypted files correctly!  
 6. Remove `/sce_sys/keystone` and `/sce_sys/clearsign` files from the directory you just downloaded on your PC.
 7. Remove `ux0/patch/GAMEID` on your Vita's memory card/microSD card. 
 8. Replace or add modded files (undub or any other kind of mod) in the directory where you downloaded all decrypted files.
