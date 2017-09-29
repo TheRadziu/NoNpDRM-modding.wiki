@@ -9,7 +9,7 @@ NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that
 * 3.60 FW
 * Henkaku or Enso
 * Wireless connection with the console
-* NoNpDRM rip of the game you want to mod (only for games with updates/eboot patching)
+* NoNpDRM rip of the game you want to mod (only for games with updates)
 
 # Rules in NoNpDRM modding
 To be added
