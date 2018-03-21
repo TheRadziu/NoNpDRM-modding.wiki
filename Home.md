@@ -5,6 +5,8 @@ Mai dumps in comparison to NoNpDRM rips use decrypted files which made game modd
 
 NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that they run and play just as their legally purchased counterparts. Due to their encryption, it was speculated that game modding cannot be done anymore, and yet, just a few hours later I released first NoNpDRM mod - Persona 4 Golden Undub. As for now, 3 days have passed since plugin's release and I successfully applied 5 mods to NoNpDRM rips. This number would be higher but right now we are limited by the total number of uploaded rips.
 
+**21.03.2018 - Since 3.65 enso updater has been released and 3.61+ fixed /patch/ method this tutorial will be rewritten to use RePatch instead (which works on both 3.60 and 3.65). This method will also do not require you to decrypt updates like 3.60 patch method did.**
+
 # Requirements
 * 3.60 FW
 * Henkaku or Enso
