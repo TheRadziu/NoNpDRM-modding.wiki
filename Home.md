@@ -11,11 +11,18 @@ NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that
 * Vita with 3.60 ENSO or 3.65 ENSO installed,
 * RePatch Plugin by Dots.
 
-# Rules in NoNpDRM modding
-To be added
+# Rules in modding
+1. There can be **ONLY** decrypted files in `/rePatch/` directory,
+2. Livearea mods are currently not supported (`/sce_sys/` directory),
+3. If a file is not called by game, it won't be loaded (example: `resources_modded_with_nipples.cpk`) so use only original filenames,
+4. If mod requires a certain update, update the game to that version. The Game will not detect the rePatch directory as a valid official patch.
+5. For optimal and most stable experience please stick to this scheme: 
+* /app/GAMEID - Fully encrypted
+* /patch/GAMEID - If present, fully encrypted
+* /rePatch/GAMEID - Only decrypted AND modded files. Avoid using decrypted and unmodded update files, use untouched and encrypted `/patch/GAMEID` instead.
 
 # Using RePatch plugin to mod encrypted games
-1. Download latest RePatch plugin from [>>> HERE <<<](https://github.com/dots-tb/rePatch-reDux0/releases/latest), transfer it to your vita and add it under *KERNEL section of your config.txt, then reboot your Console,
+1. Download latest RePatch plugin from [**>>> HERE <<<**](https://github.com/dots-tb/rePatch-reDux0/releases/latest), transfer it to your vita and add it under *KERNEL section of your config.txt, then reboot your Console,
 2. Make a new directory on your ux0: `ux0:/rePatch`
 3. In `ux0:/rePatch/` make new directory with GAMEID of the game you want to mod,
 4. In the directory you created (example: `ux0:/rePatch/PCSE00120/`) place decrypted and modded files, remember to exclude sce_sys directory,
