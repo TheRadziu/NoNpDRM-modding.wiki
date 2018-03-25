@@ -49,10 +49,14 @@ Very limited, but possible. To be added.
 Example (only proper zRIF is not provided because of obvious reasons): `psvpfsparser.exe -i PCSE00120 -o PCSE00120_decrypted -z Actual_zRIF_string_here -f cma.henkaku.xyz`
 4. When process is finished you'll be left with new directory ( `PCSE00120_decrypted` in provided example ) with decrypted files from the game/dlc/update. 
 
+# How to create your own mod?
+Sorry, but I don't want to get into that topic since every game requires different tools to extract/open/edit/repack its files depending on the compression or file type developers used. A good way to start is to google the extension and look through results, you might come across some tool that would allow you to edit that certain file(s). You might also look into paragraph below in case I already linked something useful for you.
+
 # Useful tools
-To be added
+* [Kuriimu - A general purpose game translation toolkit for authors of fan translations.](https://gbatemp.net/threads/release-kuriimu-a-general-purpose-game-translation-toolkit-for-authors-of-fan-translations.452375/)  
+More to be added.
 
 # Credits and thanks
 * Dots for his RePatch plugin, without it modding wouldn't be possible on 3.65,
 * Whole Vita modding community,
-* s1cp for the /patch/ trick he documented long time ago.
+* s1cp for the /patch/ trick he documented a long time ago.
