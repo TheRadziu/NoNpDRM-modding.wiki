@@ -8,5 +8,6 @@
 * [Through VitaShell on your console](https://github.com/TheRadziu/NoNpDRM-modding/wiki#obtaining-decrypted-game-assets-from-nonpdrm-rips-through-vitashell-decryption-on-console)  
 * [Through PSVPFSTOOLS on your PC](https://github.com/TheRadziu/NoNpDRM-modding/wiki#obtaining-decrypted-game-assets-from-nonpdrm-rips-through-psvpfstools-decryption-on-pc)  
 
-[8. Useful Tools](https://github.com/TheRadziu/NoNpDRM-modding/wiki#useful-tools)  
-[9. Credits and Thanks](https://github.com/TheRadziu/NoNpDRM-modding/wiki#credits-and-thanks)  
+[8. How to create your own mod](https://github.com/TheRadziu/NoNpDRM-modding/wiki#how-to-create-your-own-mod)
+[9. Useful Tools](https://github.com/TheRadziu/NoNpDRM-modding/wiki#useful-tools)  
+[10. Credits and Thanks](https://github.com/TheRadziu/NoNpDRM-modding/wiki#credits-and-thanks)  
