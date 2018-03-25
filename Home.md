@@ -43,7 +43,11 @@ Very limited, but possible. To be added.
 5. (optional)After you are done downloading, check if files are indeed decrypted if hex of `eboot.bin` file, starts with `SCE` then you decrypted files correctly!
 
 # Obtaining decrypted game assets from NoNpDRM rips THROUGH PSVPFSTOOLS [decryption on PC].
-To be added
+1. Download latest psvpfstools from [**>>> HERE <<<**](https://github.com/motoharu-gosuto/psvpfstools/releases) and unzip it somewhere on your pc,
+2. Obtain encrypted game/DLC or update [either from your cart/vita memory/microsd or extracted from pkg] and copy it somewhere on your pc,
+3. Now run psvpfstools with those parameters: `-i location_of_the_encrypted_files -o output_location_where_decrypted_files_will_be -z zRIF_string -f cma.henkaku.xyz`  
+Example (only proper zRIF is not provided because of obvious reasons): `psvpfsparser.exe -i PCSE00120 -o PCSE00120_decrypted -z Actual_zRIF_string_here -f cma.henkaku.xyz`
+4. When process is finished you'll be left with new directory ( `PCSE00120_decrypted` in provided example ) with decrypted files from the game/dlc/update. 
 
 # Useful tools
 To be added
