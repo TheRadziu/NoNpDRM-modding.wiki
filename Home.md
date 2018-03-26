@@ -56,6 +56,7 @@ Sorry, but I don't want to get into that topic since every game requires differe
 * [Kuriimu - A general purpose game translation toolkit for authors of fan translations.](https://gbatemp.net/threads/release-kuriimu-a-general-purpose-game-translation-toolkit-for-authors-of-fan-translations.452375/)  
 * [SonicAudioTools - for modifying cri audio files](https://github.com/blueskythlikesclouds/SonicAudioTools)  
 * [QuickBMS - generic files extractor and reimporter (needs custom scripts)](http://aluigi.altervista.org/quickbms.htm)  
+* [The Binding of Isaac Rebirth: Mod Conversion Kit](https://www.se7ensins.com/forums/threads/release-the-binding-of-isaac-rebirth-mod-conversion-kit-tboi-mod-converter.1560516/)  
 More to be added.
 
 # Credits and thanks
