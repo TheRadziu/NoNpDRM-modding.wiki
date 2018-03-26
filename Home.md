@@ -22,14 +22,14 @@ NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that
 * /rePatch/GAMEID - Only decrypted AND modded files. Avoid using decrypted and unmodded update files, use untouched and encrypted `/patch/GAMEID` instead.
 
 # Using RePatch plugin to mod encrypted games
-1. Download latest RePatch plugin from [**>>> HERE <<<**](https://github.com/dots-tb/rePatch-reDux0/releases/latest), transfer it to your vita and add it under *KERNEL section of your config.txt, then reboot your Console,
+1. Download latest RePatch plugin from [**>>> HERE <<<**](https://github.com/dots-tb/rePatch-reDux0/releases/latest), transfer it to your vita and add it under *KERNEL section of your config.txt (`ur0:tai/repatch.skprx` or `ux0:tai/repatch.skprx`), then reboot your Console,
 2. Make a new directory on your ux0: `ux0:/rePatch`
 3. In `ux0:/rePatch/` make new directory with GAMEID of the game you want to mod,
 4. In the directory you created (example: `ux0:/rePatch/PCSE00120/`) place decrypted and modded files, remember to exclude sce_sys directory,
 5. That should be it, now run your game and enjoy the mod you just installed!
 
 # Saving memory space while using mods
-If you did test the mod and it is working, make sure all modded files in `ux0:/repatch/GAMEID` contain full game's data. (have similar or bigger file size to the files in `/app/GAMEID`). If they do (in case of undubs for example), simply remove files from `ux0:/app/GAMEID` that have their counterparts in `ux0:/patch/GAMEID`. Vita will always load files in `/repatch/` instead of `/app/` or `/patch/` if they are present. This applies only to the files that have been modded.  
+If you did test the mod and it is working, make sure all modded files in `ux0:/repatch/GAMEID` contain full game's data. (have similar or bigger file size to the files in `/app/GAMEID` or `/patch/GAMEID`). If they do (in case of undubs for example), simply remove files from `ux0:/app/GAMEID` and/or in `ux0:/patch/GAMEID` that have their counterparts in `ux0:/repatch/GAMEID`. Vita will always load files in `/repatch/` instead of `/app/` or `/patch/` if they are present. This applies only to the files that have been modded.  
 **Keep other files and directories like `eboot.bin`,`/sce_modules/` and `/sce_sys/` in `/app/GAMEID/`**
 
 # Eboot modding
@@ -54,6 +54,8 @@ Sorry, but I don't want to get into that topic since every game requires differe
 
 # Useful tools
 * [Kuriimu - A general purpose game translation toolkit for authors of fan translations.](https://gbatemp.net/threads/release-kuriimu-a-general-purpose-game-translation-toolkit-for-authors-of-fan-translations.452375/)  
+* [SonicAudioTools - for modifying cri audio files](https://github.com/blueskythlikesclouds/SonicAudioTools)  
+* [QuickBMS - generic files extractor and reimporter (needs custom scripts)](http://aluigi.altervista.org/quickbms.htm)  
 More to be added.
 
 # Credits and thanks
