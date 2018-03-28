@@ -37,7 +37,7 @@ Very limited, but possible. To be added.
 
 # Obtaining decrypted game assets from NoNpDRM rips THROUGH VITASHELL [decryption on console].
 1. Open VitaShell and update it to latest version possible. 
-2. Go to `ux0:/app/` [or `ux0:/patch/`] folder, using dpad select the GAMEID directory of a chosen game you want to obtain assets from and press triangle -> more -> Open decrypted.
+2. Go to `ux0:/app/` [or `ux0:/patch/`] folder, using dpad select the GAMEID directory of a chosen game you want to obtain assets from and press triangle -> Open decrypted.
 3. Press SELECT to open FTP server (switch it under START key if you have USB connection chosen).
 4. Using FTP client on PC, connect to vita, then guide to `ux0:/app/GAMEID` [or `ux0:/patch/GAMEID`] directory. Make sure you open this folder and download all its contents to PC. 
 5. (optional)After you are done downloading, check if files are indeed decrypted if hex of `eboot.bin` file, starts with `SCE` then you decrypted files correctly!
