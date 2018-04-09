@@ -28,6 +28,18 @@ NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that
 4. In the directory you created (example: `ux0:/rePatch/PCSE00120/`) place decrypted and modded files, remember to exclude sce_sys directory,
 5. That should be it, now run your game and enjoy the mod you just installed!
 
+# Using RePatch plugin to use decrypted DLCs or mod encrypted DLCs
+1. Download latest RePatch plugin from [**>>> HERE <<<**](https://github.com/dots-tb/rePatch-reDux0/releases/latest), transfer it to your vita and add it under *KERNEL section of your config.txt (`ur0:tai/repatch.skprx` or `ux0:tai/repatch.skprx`), then reboot your Console,  
+**(NOTE: It needs next RePatch update that hasnt been released to the public yet)**
+2. Make a new directory on your ux0: `ux0:/rePatch`
+3. In `ux0:/rePatch/` make new directory with GAMEID of a basegame, then inside of that directory make new addcont directory. You should end up with something like `ux0:/rePatch/GAMEID/addcont/` 
+4. Inside of that `/addcont/` place your directories with decrypted/mai/vitamin/modded DLCs (full or just modded files) using this scheme:
+`ux0:/rePatch/GAMEID/DLCID/`
+5. Now, depending what DLC mode you gonna use:  
+* **ENCRYPTED ONLY**: That means you have the retail/nonpdrm DLCs installed and you just want to mod them. You can run the game and enjoy modded NoNpDRM/retail DLCs.  
+* **DECRYPTED ONLY**: That means you don't have ANY nonpdrm or retail DLCs installed for this game. You can run the game and enjoy the DLCs.  
+* **MIXED**: That means you have both retail/nonpdrm DLCs installed AND mai/vitamin/decrypted DLCs. This will require you to do one more step that will be described in next wiki update.  
+
 # Saving memory space while using mods
 If you tested the mod and it works without issues, make sure all modded files in `ux0:/repatch/GAMEID` contain the same amount of data as the original (have similar or bigger file size to the files in `/app/GAMEID` or `/patch/GAMEID`). If they do (in case of undubs for example), simply remove files from `ux0:/app/GAMEID` and/or in `ux0:/patch/GAMEID` that have their counterparts in `ux0:/repatch/GAMEID`. Vita will always load files in `/repatch/` instead of `/app/` or `/patch/` if they are present. This applies only to the files that have been modded.  
 **Keep other files and directories like `eboot.bin`,`/sce_modules/` and `/sce_sys/` in `/app/GAMEID/` and/or `/patch/GAMEID/`**
