@@ -19,7 +19,8 @@ NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that
 5. For optimal and most stable experience please stick to this scheme: 
 * /app/GAMEID - Fully encrypted
 * /patch/GAMEID - If present, fully encrypted
-* /rePatch/GAMEID - Only decrypted AND modded files. Avoid using decrypted and unmodded update files, use untouched and encrypted `/patch/GAMEID` instead.
+* /rePatch/GAMEID - Only decrypted AND modded files. Avoid using decrypted and unmodded update files, use untouched and encrypted `/patch/GAMEID` instead  
+* /rePatch/GAMEID/addcont/DLCID - Only decrypted and/or modded DLC files.
 
 # Using RePatch plugin to mod encrypted games
 1. Download latest RePatch plugin from [**>>> HERE <<<**](https://github.com/dots-tb/rePatch-reDux0/releases/latest), transfer it to your vita and add it under *KERNEL section of your config.txt (`ur0:tai/repatch.skprx` or `ux0:tai/repatch.skprx`), then reboot your Console,
@@ -34,7 +35,7 @@ NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that
 2. Make a new directory on your ux0: `ux0:/rePatch`
 3. In `ux0:/rePatch/` make new directory with GAMEID of a basegame, then inside of that directory make new addcont directory. You should end up with something like `ux0:/rePatch/GAMEID/addcont/` 
 4. Inside of that `/addcont/` place your directories with decrypted/mai/vitamin/modded DLCs (full or just modded files) using this scheme:
-`ux0:/rePatch/GAMEID/DLCID/`
+`ux0:/rePatch/GAMEID/addcont/DLCID/`
 5. Now, depending what DLC mode you gonna use:  
 * **ENCRYPTED ONLY**: That means you have the retail/nonpdrm DLCs installed and you just want to mod them. You can run the game and enjoy modded NoNpDRM/retail DLCs.  
 * **DECRYPTED ONLY**: That means you don't have ANY nonpdrm or retail DLCs installed for this game. You can run the game and enjoy the DLCs.  
@@ -56,10 +57,10 @@ Very limited, but possible. To be added.
 
 # Obtaining decrypted game assets from NoNpDRM rips THROUGH PSVPFSTOOLS [decryption on PC].
 1. Download latest psvpfstools from [**>>> HERE <<<**](https://github.com/motoharu-gosuto/psvpfstools/releases) and unzip it somewhere on your pc,
-2. Obtain encrypted game/DLC or update [either from your cart/vita memory/microsd or extracted from pkg] and copy it somewhere on your pc,
+2. Obtain encrypted game/patch/DLC or update [either from your cart/vita memory/microsd or extracted from pkg] and copy it somewhere on your pc,
 3. Now run psvpfstools with those parameters: `-i location_of_the_encrypted_files -o output_location_where_decrypted_files_will_be -z zRIF_string -f cma.henkaku.xyz`  
 Example (only proper zRIF is not provided because of obvious reasons): `psvpfsparser.exe -i PCSE00120 -o PCSE00120_decrypted -z Actual_zRIF_string_here -f cma.henkaku.xyz`
-4. When process is finished you'll be left with new directory ( `PCSE00120_decrypted` in provided example ) with decrypted files from the game/dlc/update. 
+4. When process is finished you'll be left with new directory ( `PCSE00120_decrypted` in provided example ) with decrypted files from the game/DLC/update. 
 
 # How to create your own mod?
 Sorry, but I don't want to get into that topic since every game requires different tools to extract/open/edit/repack its files depending on the compression or file type developers used. A good way to start is to google the extension and look through results, you might come across some tool that would allow you to edit that certain file(s). You might also look into paragraph below in case I already linked something useful for you.
