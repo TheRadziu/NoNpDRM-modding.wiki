@@ -41,12 +41,17 @@ NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that
 * **DECRYPTED ONLY**: That means you don't have ANY nonpdrm or retail DLCs installed for this game. You can run the game and enjoy the DLCs.  
 * **MIXED**: That means you have both retail/nonpdrm DLCs installed AND mai/vitamin/decrypted DLCs. This will require you to do one more step that will be described in next wiki update.  
 
+**NOTE: DECRYPTED ONLY AND MIXED DLC MODES ALLOW CUSTOM DLCS. THAT MEANS IF GAME DOESNT HAVE DLCIDS HARDCODED YOU SHOULD BE ABLE TO MAKE NEW DIRECTORY WITH A NEW NAME AND MAKE YOUR OWN CUSTOM DLC(s). GAMES THAT HAS BEEN CONFIRMED TO SUPPORT CUSTOM DLCS ARE:**  
+* Toukiden 2  
+* More to be added later on  
+
 # Saving memory space while using mods
 If you tested the mod and it works without issues, make sure all modded files in `ux0:/repatch/GAMEID` contain the same amount of data as the original (have similar or bigger file size to the files in `/app/GAMEID` or `/patch/GAMEID`). If they do (in case of undubs for example), simply remove files from `ux0:/app/GAMEID` and/or in `ux0:/patch/GAMEID` that have their counterparts in `ux0:/repatch/GAMEID`. Vita will always load files in `/repatch/` instead of `/app/` or `/patch/` if they are present. This applies only to the files that have been modded.  
 **Keep other files and directories like `eboot.bin`,`/sce_modules/` and `/sce_sys/` in `/app/GAMEID/` and/or `/patch/GAMEID/`**
 
 # Eboot modding
-Very limited, but possible. To be added.
+Very limited, but possible. You can use Mai decrypted and modified eboot in `/rePatch/GAMEID/` on NoNpDRM/retail games.   Remember doing so will convert the whole game to MaiDump, bringing back save glitch and all other mai-related issues.  
+Proper Eboot decryption hopefully coming in the future!
 
 # Obtaining decrypted game assets from NoNpDRM rips THROUGH VITASHELL [decryption on console].
 1. Open VitaShell and update it to latest version possible. 
