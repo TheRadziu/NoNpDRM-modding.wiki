@@ -43,6 +43,8 @@ NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that
 
 **NOTE: DECRYPTED ONLY AND MIXED DLC MODES ALLOW CUSTOM DLCS. THAT MEANS IF GAME DOESNT HAVE DLCIDS HARDCODED YOU SHOULD BE ABLE TO MAKE NEW DIRECTORY WITH A NEW NAME AND MAKE YOUR OWN CUSTOM DLC(s). GAMES THAT HAS BEEN CONFIRMED TO SUPPORT CUSTOM DLCS ARE:**  
 * Toukiden 2  
+* Hyperdimension Neptunia U - Action Unleashed  
+* Taiko no Tatsujin: V Version  
 * More to be added later on  
 
 # Saving memory space while using mods
