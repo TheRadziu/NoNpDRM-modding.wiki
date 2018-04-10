@@ -38,7 +38,7 @@ NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that
 `ux0:/rePatch/GAMEID/addcont/DLCID/`
 5. Now, depending what DLC mode you gonna use:  
 * **ENCRYPTED ONLY**: That means you have the retail/nonpdrm DLCs installed and you just want to mod them. You can run the game and enjoy modded NoNpDRM/retail DLCs.  
-* **DECRYPTED ONLY**: That means you don't have ANY nonpdrm or retail DLCs installed for this game. You can run the game and enjoy the DLCs.  
+* **DECRYPTED ONLY**: That means you don't have ANY nonpdrm or retail DLCs installed for this game. For this mode you need to make sure there is no `ux0:/addcont/gameid/` and remove it if present. You can run the game and enjoy the DLCs.  
 * **MIXED**: That means you have both retail/nonpdrm DLCs installed AND mai/vitamin/decrypted DLCs. This DLC mode requires you to install and run `rePatch Addcont Injection Deficiency Supplement` homebrew by dots with `ux0:/rePatch/GAMEID/addcont/DLCID` directories already present in order to work. (this step will be updated with Download link as soon as it gets released to public)  
 
 **NOTE: DECRYPTED ONLY AND MIXED DLC MODES ALLOW CUSTOM DLCS. THAT MEANS IF GAME DOESNT HAVE DLCIDS HARDCODED YOU SHOULD BE ABLE TO MAKE NEW DIRECTORY WITH A NEW NAME AND MAKE YOUR OWN CUSTOM DLC(s). GAMES THAT HAS BEEN CONFIRMED TO SUPPORT CUSTOM DLCS ARE:**  
