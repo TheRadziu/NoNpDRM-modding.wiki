@@ -20,7 +20,7 @@ NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that
 * /app/GAMEID - Fully encrypted
 * /patch/GAMEID - If present, fully encrypted
 * /rePatch/GAMEID - Only decrypted AND modded files. Avoid using decrypted and unmodded update files, use untouched and encrypted `/patch/GAMEID` instead  
-* /rePatch/GAMEID/addcont/DLCID - Only decrypted and/or modded DLC files.
+* /reAddcont/GAMEID/DLCID - Only decrypted and/or modded DLC files.
 
 # Using RePatch plugin to mod encrypted games
 1. Download latest RePatch plugin from [**>>> HERE <<<**](https://github.com/dots-tb/rePatch-reDux0/releases/latest), transfer it to your vita and add it under *KERNEL section of your config.txt (`ur0:tai/repatch.skprx` or `ux0:tai/repatch.skprx`), then reboot your Console,
@@ -31,14 +31,14 @@ NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that
 
 # Using RePatch plugin to use decrypted DLCs or mod encrypted DLCs
 1. Download latest RePatch plugin from [**>>> HERE <<<**](https://github.com/dots-tb/rePatch-reDux0/releases/latest), transfer it to your vita and add it under *KERNEL section of your config.txt (`ur0:tai/repatch.skprx` or `ux0:tai/repatch.skprx`), then reboot your Console,  
-2. Make a new directory on your ux0: `ux0:/rePatch`
-3. In `ux0:/rePatch/` make new directory with GAMEID of a basegame, then inside of that directory make new addcont directory. You should end up with something like `ux0:/rePatch/GAMEID/addcont/` 
-4. Inside of that `/addcont/` place your directories with decrypted/mai/vitamin/modded DLCs (full or just modded files) using this scheme:
-`ux0:/rePatch/GAMEID/addcont/DLCID/`
+2. Make a new directory on your ux0: `ux0:/reAddcont`,
+3. In `ux0:/reAddcont/` make a new directory with GAMEID of a basegame. You should end up with something like `ux0:/reAddcont/GAMEID/` 
+4. Inside of that `/GAMEID/` place your directories with decrypted/mai/vitamin/modded DLCs (full or just modded files) using this scheme:
+`ux0:/reAddcont/GAMEID/DLCID/`
 5. Now, depending what DLC mode you gonna use:  
 * **ENCRYPTED ONLY**: That means you have the retail/nonpdrm DLCs installed and you just want to mod them. You can run the game and enjoy modded NoNpDRM/retail DLCs.  
 * **DECRYPTED ONLY**: That means you don't have ANY nonpdrm or retail DLCs installed for this game. For this mode you need to make sure there is no `ux0:/addcont/gameid/` and remove it if present. You can run the game and enjoy the DLCs.  
-* **MIXED**: That means you have both retail/nonpdrm DLCs installed AND mai/vitamin/decrypted DLCs. This DLC mode requires you to install and run `rePatch Addcont Injection Deficiency Supplement` homebrew by dots [**>>> DOWNLOAD HERE <<<**](https://github.com/dots-tb/rePatch-reDux0/releases/latest) with `ux0:/rePatch/GAMEID/addcont/DLCID` directories already present in order to work.   
+* **MIXED**: That means you have both retail/nonpdrm DLCs installed AND mai/vitamin/decrypted DLCs. This DLC mode requires you to install and run `rePatch Addcont Injection Deficiency Supplement` homebrew by dots [**>>> DOWNLOAD HERE <<<**](https://github.com/dots-tb/rePatch-reDux0/releases/latest) with `ux0:/reAddcont/GAMEID/DLCID` directories already present in order to work.   
 
 **NOTE: DECRYPTED ONLY AND MIXED DLC MODES ALLOW CUSTOM DLCS. THAT MEANS IF GAME DOESNT HAVE DLCIDS HARDCODED YOU SHOULD BE ABLE TO MAKE NEW DIRECTORY WITH A NEW NAME AND MAKE YOUR OWN CUSTOM DLC(s). GAMES THAT HAS BEEN CONFIRMED TO SUPPORT CUSTOM DLCS ARE:**  
 * Toukiden 2  
