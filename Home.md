@@ -7,8 +7,10 @@ NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that
 
 **25.03.2018 - Due to a new breakthrough in plugin development, this tutorial has been updated to use `/rePatch/` method. It's easier than previous `/patch/` method and works on both hacked firmwares (3.60 and 3.65).**
 
+**16.07.2018 - LetMaiDie Game Decrypter have been announced. It will allow you to mod nonpdrm or retail eboots without introducing any mai-related bugs. The tutorial will be updated shortly before the release of the decrypter.**
+
 # Requirements
-* Vita with 3.60 ENSO or 3.65 ENSO installed,
+* Vita with henkaku or ENSO installed (3.60,3.65,3.68)
 * RePatch Plugin by Dots.
 
 # Rules in modding
@@ -50,9 +52,9 @@ NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that
 If you tested the mod and it works without issues, make sure all modded files in `ux0:/repatch/GAMEID` contain the same amount of data as the original (have similar or bigger file size to the files in `/app/GAMEID` or `/patch/GAMEID`). If they do (in case of undubs for example), simply remove files from `ux0:/app/GAMEID` and/or in `ux0:/patch/GAMEID` that have their counterparts in `ux0:/repatch/GAMEID`. Vita will always load files in `/repatch/` instead of `/app/` or `/patch/` if they are present. This applies only to the files that have been modded.  
 **Keep other files and directories like `eboot.bin`,`/sce_modules/` and `/sce_sys/` in `/app/GAMEID/` and/or `/patch/GAMEID/`**
 
-# Eboot modding
+# Eboot modding and/or running 3.65+ games on 3.60 and 3.65.
 Very limited, but possible. You can use Mai decrypted and modified eboot in `ux0:/rePatch/GAMEID/` on NoNpDRM/retail games.   Remember doing so will convert the whole game to MaiDump, bringing back save glitch and all other mai-related issues.  
-Proper Eboot decryption hopefully coming in the future!
+Proper Eboot decryption tutorial coming soon!
 
 # Obtaining decrypted game assets from NoNpDRM rips THROUGH VITASHELL [decryption on console].
 1. Open VitaShell and update it to latest version possible. 
@@ -79,6 +81,7 @@ Sorry, but I don't want to get into that topic since every game requires differe
 More to be added.
 
 # Credits and thanks
-* Dots for his RePatch plugin, without it modding wouldn't be possible on 3.65,
+* Dots for his RePatch plugin, without it modding wouldn't be possible on 3.61+,
+* CelesteBlue for his RE and Decrypter's kernel code,
 * Whole Vita modding community,
 * s1cp for the /patch/ trick he documented a long time ago.
