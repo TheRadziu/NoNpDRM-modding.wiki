@@ -53,7 +53,7 @@ If you tested the mod and it works without issues, make sure all modded files in
 **Keep other files and directories like `eboot.bin`,`/sce_modules/` and `/sce_sys/` in `/app/GAMEID/` and/or `/patch/GAMEID/`**
 
 # Eboot modding and/or running 3.65+ games on 3.60 and 3.65.
-**THIS PART OF THE TUTORIAL IS STILL BEING WRITTEN AND MIGHT CHANGE. LINKS WILL BE SUPPLIED AFTER ALL THE TOOLS ARE RELEASED TO THE PUBLIC. TOO DRUNK FINISH WRITING CURRENT DRAFT**  
+**THIS PART OF THE TUTORIAL IS STILL BEING WRITTEN AND MIGHT CHANGE. LINKS WILL BE SUPPLIED AFTER ALL THE TOOLS ARE RELEASED TO THE PUBLIC. TOO DRUNK TO FINISH WRITING CURRENT DRAFT**  
 Thanks to CelesteBlue and Dots_tb proper eboot modding is now possible! As a side effect of DRM decryption, game becomes playable on all firmwares (ex. you can use decrypted files to play 3.68 game/patch on 3.60 firmware).  
 To mod an EBOOT you first need to decrypt it using FAG Dec (French-American Game Decrypter) or obtain already pre-made compatibility pack that was made using that tool by someone else.  
 **If you are using Pre-made compatibility pack you downloaded from the internet, you need to do step 1a). If you are decrypting eboot by yourself, do step 1b) instead**
