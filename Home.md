@@ -59,12 +59,12 @@ To mod an EBOOT you first need to decrypt it using FAG Dec (French-American Game
 **If you are using Pre-made compatibility pack you downloaded from the internet, you need to do step 1a). If you are decrypting eboot by yourself, do step 1b) instead**
 1. Decrypt or obtain game's eboot in ELF format:  
 a) If you downloaded comp pack (.ppk) extract it somewhere using any archive tool (winrar, winzip, 7zip and so on) then use unself.exe ( [**>>> HERE <<<**]() ) to create eboot.bin.elf file.  
-b) If you want to decrypt the eboot yourself, download FAG Dec from [**>>> HERE <<<**](), install the vpk on your vita using VITASHELL. Now run FAG Dec, select the desided game using X button and then press X button again on **DECRYPT ALL(DONE)**. Press O to get back to main menu and press START button and select **START DECRYPT(ELF)** to start decrypting.  
-**NOTE: If you dont plan to mod the eboot and just want to make the Compatibility Pack for this game or update, select START DECRYPT(SELF) instead.**  
-After it's done doing DRM decryption, you can exit the app and copy `ux0:/FrAmGamesDec/` directory to your PC.
+b) If you want to decrypt the eboot yourself, download FAG Dec from [**>>> HERE <<<**](https://github.com/CelesteBlue-dev/PSVita-RE-tools/tree/master/FAGDec/build), install the vpk on your vita using VITASHELL. Now run FAG Dec, select the desired game using X button and then press X button again on **DECRYPT ALL(DONE)**. Press O to get back to main menu and press START button and select **START DECRYPT(ELF)** to start decrypting.  
+**NOTE: If you don't plan to mod the eboot and just want to make the Compatibility Pack for this game or update, select START DECRYPT(SELF) instead.**  
+After it's done decrypting DRM encryption, you can exit the app and copy `ux0:/FAGDec/` directory to your PC.
 2. Mod the eboot using hex tool and/or IDA pro.
 3. Compress modified eboot (and rest of the modules if you decrypted them yourself) using make_fself.exe ( [**>>> HERE <<<**]() ).  
-a) for eboot only: `make_fself.exe -e -c eboot.bin.elf eboot.bin`  
+a) for eboot only: `make_fself.exe -e -c eboot.bin.elf eboot.bin`, then hex edit 'eboot.bin` with auth from `self_auth.bin`. Just paste the auth content into offset 0x80.
 b) for eboot + all modules use my easy python script [**>>> FSELF_all.py <<<**](). Copy or save it to the directory where `eboot.bin.elf` and `sce_module` directory are and run it using python3.
 
 # Obtaining decrypted game assets from NoNpDRM rips THROUGH VITASHELL [decryption on console].
