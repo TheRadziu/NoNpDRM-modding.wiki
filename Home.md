@@ -64,7 +64,7 @@ b) If you want to decrypt the eboot yourself, download FAG Dec from [**>>> HERE 
 After it's done decrypting DRM encryption, you can exit the app and copy `ux0:/FAGDec/` directory to your PC.
 2. Mod the eboot using hex tool and/or IDA pro.
 3. Compress modified eboot (and rest of the modules if you decrypted them yourself) using make_fself.exe ( [**>>> HERE <<<**]() ).  
-a) for eboot only: `make_fself.exe -e -c eboot.bin.elf eboot.bin`, then hex edit 'eboot.bin` with auth from `self_auth.bin`. Just paste the auth content into offset 0x80.
+a) for eboot only: `make_fself.exe -e -c eboot.bin.elf eboot.bin`, then hex edit `eboot.bin` with auth from `self_auth.bin`. Just paste the auth content into offset 0x80.
 b) for eboot + all modules use my easy python script [**>>> FSELF_all.py <<<**](). Copy or save it to the directory where `eboot.bin.elf` and `sce_module` directory are and run it using python3.
 
 # Obtaining decrypted game assets from NoNpDRM rips THROUGH VITASHELL [decryption on console].
