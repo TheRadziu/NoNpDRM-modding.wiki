@@ -58,7 +58,7 @@ Thanks to CelesteBlue and Dots_tb proper eboot modding is now possible! As a sid
 To mod an EBOOT you first need to decrypt it using FAG Dec (French-American Game Decrypter) or obtain already pre-made compatibility pack that was made using that tool by someone else.  
 **If you are using Pre-made compatibility pack you downloaded from the internet, you need to do step 1a). If you are decrypting eboot by yourself, do step 1b) instead**
 1. Decrypt or obtain game's eboot in ELF format:  
-a) If you downloaded comp pack (.ppk) extract it somewhere using any archive tool (winrar, winzip, 7zip and so on) then use unself.exe ( [**>>> HERE <<<**]() ) to create eboot.bin.elf file.  
+a) If you downloaded comp pack (.ppk) extract it somewhere using any archive tool (winrar, winzip, 7zip and so on) then use vita-unmake-fself.exe ( [**>>> HERE <<<**](https://github.com/CelesteBlue-dev/PSVita-RE-tools/tree/master/vita-unmake-fself) ) to create eboot.bin.elf file.  
 b) If you want to decrypt the eboot yourself, download FAG Dec from [**>>> HERE <<<**](https://github.com/CelesteBlue-dev/PSVita-RE-tools/tree/master/FAGDec/build), install the vpk on your vita using VITASHELL. Now run FAG Dec, select the desired game using X button and then press X button again on **DECRYPT ALL(DONE)**. Press O to get back to main menu and press START button and select **START DECRYPT(ELF)** to start decrypting.  
 **NOTE: If you don't plan to mod the eboot and just want to make the Compatibility Pack for this game or update, select START DECRYPT(SELF) instead.**  
 After it's done decrypting DRM encryption, you can exit the app and copy `ux0:/FAGDec/` directory to your PC.
