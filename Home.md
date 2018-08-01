@@ -9,6 +9,8 @@ NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that
 
 **16.07.2018 - LetMaiDie Game Decrypter have been announced. It will allow you to mod nonpdrm or retail eboots without introducing any mai-related bugs. The tutorial will be updated shortly before the release of the decrypter.**
 
+**01.08.2018 - All current eboot modding tools are released and now linked in tutorial :)**
+
 # Requirements
 * Vita with henkaku or ENSO installed (3.60,3.65,3.68)
 * RePatch Plugin by Dots.
@@ -52,20 +54,19 @@ NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that
 If you tested the mod and it works without issues, make sure all modded files in `ux0:/repatch/GAMEID` contain the same amount of data as the original (have similar or bigger file size to the files in `/app/GAMEID` or `/patch/GAMEID`). If they do (in case of undubs for example), simply remove files from `ux0:/app/GAMEID` and/or in `ux0:/patch/GAMEID` that have their counterparts in `ux0:/repatch/GAMEID`. Vita will always load files in `/repatch/` instead of `/app/` or `/patch/` if they are present. This applies only to the files that have been modded.  
 **Keep other files and directories like `eboot.bin`,`/sce_modules/` and `/sce_sys/` in `/app/GAMEID/` and/or `/patch/GAMEID/`**
 
-# Eboot modding and/or running 3.65+ games on 3.60 and 3.65.
-**THIS PART OF THE TUTORIAL IS STILL BEING WRITTEN AND MIGHT CHANGE. LINKS WILL BE SUPPLIED AFTER ALL THE TOOLS ARE RELEASED TO THE PUBLIC. TOO DRUNK TO FINISH WRITING CURRENT DRAFT**  
-Thanks to CelesteBlue and Dots_tb proper eboot modding is now possible! As a side effect of DRM decryption, game becomes playable on all firmwares (ex. you can use decrypted files to play 3.68 game/patch on 3.60 firmware).  
+# Eboot modding and/or running 3.65+ games on 3.60 and 3.65. 
+Thanks to CelesteBlue and Dots_tb proper eboot modding is now possible! As a side effect of DRM decryption, a game becomes playable on all firmwares (ex. you can use decrypted files to play 3.68 game/patch on 3.60 firmware).  
 To mod an EBOOT you first need to decrypt it using FAG Dec (French-American Game Decrypter) or obtain already pre-made compatibility pack that was made using that tool by someone else.  
 **If you are using Pre-made compatibility pack you downloaded from the internet, you need to do step 1a). If you are decrypting eboot by yourself, do step 1b) instead**
 1. Decrypt or obtain game's eboot in ELF format:  
 a) If you downloaded comp pack (.ppk) extract it somewhere using any archive tool (winrar, winzip, 7zip and so on) then use vita-unmake-fself.exe ( [**>>> HERE <<<**](https://github.com/CelesteBlue-dev/PSVita-RE-tools/tree/master/vita-unmake-fself) ) to create eboot.bin.elf file.  
-b) If you want to decrypt the eboot yourself, download FAG Dec from [**>>> HERE <<<**](https://github.com/CelesteBlue-dev/PSVita-RE-tools/tree/master/FAGDec/build), install the vpk on your vita using VITASHELL. Now run FAG Dec, select the desired game using X button and then press X button again on **DECRYPT ALL(DONE)**. Press O to get back to main menu and press START button and select **START DECRYPT(ELF)** to start decrypting.  
+b) If you want to decrypt the eboot yourself, download FAG Dec from [**>>> HERE <<<**](https://github.com/CelesteBlue-dev/PSVita-RE-tools/tree/master/FAGDec), install the vpk on your vita using VITASHELL. Now run FAG Dec, select the desired game using X button and then press X button again on **DECRYPT ALL(DONE)**. Press O to get back to main menu, select **[START]Decrypt modules in list** and then select **START DECRYPT(ELF)** to start decrypting.  
 **NOTE: If you don't plan to mod the eboot and just want to make the Compatibility Pack for this game or update, select START DECRYPT(SELF) instead.**  
 After it's done decrypting DRM encryption, you can exit the app and copy `ux0:/FAGDec/` directory to your PC.
 2. Mod the eboot using hex tool and/or IDA pro.
-3. Compress modified eboot (and rest of the modules if you decrypted them yourself) using make_fself.exe ( [**>>> HERE <<<**]() ).  
-a) for eboot only: `make_fself.exe -e -c eboot.bin.elf eboot.bin`, then hex edit `eboot.bin` with auth from `self_auth.bin`. Just paste the auth content into offset 0x80.  
-b) for eboot + all modules use my easy python script [**>>> FSELF_all.py <<<**](https://gist.github.com/TheRadziu/7eacf9fcfdfe25ab8f1d34720529b780). Copy or save it to the FAGDec directory you downloaded from vita then run using python3.
+3. Compress modified eboot (and rest of the modules if you decrypted them yourself) using make_fself.exe ( [**>>> HERE <<<**](http://mirr.re/d/B6I) ).  
+a) for eboot only: `make_fself.exe -e -c eboot.bin.elf eboot.bin`, then hex edit produced `eboot.bin` file with auth from `self_auth.bin`. Just paste the auth content into offset 0x80.  
+b) for eboot + all modules use my easy python script [**>>> FSELF_all.py <<<**](https://gist.github.com/TheRadziu/7eacf9fcfdfe25ab8f1d34720529b780). Copy or save it to the FAGDec directory you downloaded from vita, edit it with full path to make_fself.exe and run using python3.
 
 # Obtaining decrypted game assets from NoNpDRM rips THROUGH VITASHELL [decryption on console].
 1. Open VitaShell and update it to latest version possible. 
