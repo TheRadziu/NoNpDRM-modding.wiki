@@ -4,7 +4,7 @@
 [4. Using RePatch plugin to mod encrypted games](https://github.com/TheRadziu/NoNpDRM-modding/wiki#using-repatch-plugin-to-mod-encrypted-games)  
 [5. Using Repatch plugin to use Mai/Vitamin/Decrypted DLCs and/or mod encrypted DLCs](https://github.com/TheRadziu/NoNpDRM-modding/wiki#using-repatch-plugin-to-use-decrypted-dlcs-or-mod-encrypted-dlcs)  
 [6. Saving memory space](https://github.com/TheRadziu/NoNpDRM-modding/wiki#saving-memory-space-while-using-nonpdrm-mods)  
-[7. Eboot modding](https://github.com/TheRadziu/NoNpDRM-modding/wiki#eboot-modding)  
+[7. Eboot modding](https://github.com/TheRadziu/NoNpDRM-modding/wiki#eboot-modding-andor-running-365-games-on-360-and-365)  
 8. Obtaining decrypted assets:  
 * [Through VitaShell on your console](https://github.com/TheRadziu/NoNpDRM-modding/wiki#obtaining-decrypted-game-assets-from-nonpdrm-rips-through-vitashell-decryption-on-console)  
 * [Through PSVPFSTOOLS on your PC](https://github.com/TheRadziu/NoNpDRM-modding/wiki#obtaining-decrypted-game-assets-from-nonpdrm-rips-through-psvpfstools-decryption-on-pc)  
