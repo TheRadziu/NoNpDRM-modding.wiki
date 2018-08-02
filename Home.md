@@ -5,7 +5,7 @@ Mai dumps in comparison to NoNpDRM rips use decrypted files which made game modd
 
 NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that they run and play just as their legally purchased counterparts. Due to their encryption, it was speculated that game modding cannot be done anymore, and yet, just a few hours later I released first NoNpDRM mod - Persona 4 Golden Undub. As for now, 3 days have passed since plugin's release and I successfully applied 5 mods to NoNpDRM rips.
 
-**25.03.2018 - Due to a new breakthrough in plugin development, this tutorial has been updated to use `/rePatch/` method. It's easier than previous `/patch/` method and works on both hacked firmwares (3.60 and 3.65).**
+**25.03.2018 - Due to a new breakthrough in plugin development, this tutorial has been updated to use `/rePatch/` method. It's easier than previous `/patch/` method and works on ALL hacked firmwares (3.60, 3.65, 3.68).**
 
 **16.07.2018 - LetMaiDie Game Decrypter have been announced. It will allow you to mod nonpdrm or retail eboots without introducing any mai-related bugs. The tutorial will be updated shortly before the release of the decrypter.**
 
