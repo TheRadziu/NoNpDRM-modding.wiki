@@ -70,7 +70,23 @@ After it's done decrypting DRM encryption, you can exit the app and copy `ux0:/F
 3. Compress modified eboot (and rest of the modules if you decrypted them yourself) using make_fself.exe ( [**>>> HERE <<<**](http://mirr.re/d/B6I) ).  
 a) for eboot only: `make_fself.exe -e -c eboot.bin.elf eboot.bin`, then hex edit produced `eboot.bin` file with auth from `self_auth.bin`. Just paste the auth content into offset 0x80.  
 b) for eboot + all modules use my easy python script [**>>> FSELF_all.py <<<**](https://gist.github.com/TheRadziu/7eacf9fcfdfe25ab8f1d34720529b780). Copy or save it to the FAGDec directory you downloaded from vita, edit it with full path to make_fself.exe and run using python3.
-4. Copy files back to vita to `ux0:/RePatch/GAMEID/` and test/play the game :)
+4. Copy files back to vita to `ux0:/RePatch/GAMEID/` and test/play the game :)  
+
+# Eboot modding and/or running 3.65+ games on 3.60 and 3.65 (using open source tools only). 
+Thanks to CelesteBlue and Dots_tb proper eboot modding is now possible! As a side effect of DRM decryption, a game becomes playable on all firmwares (ex. you can use decrypted files to play 3.68 game/patch on 3.60 firmware).  
+To mod an EBOOT you first need to decrypt it using FAG Dec (French-American Game Decrypter) or obtain already pre-made compatibility pack that was made using that tool by someone else.  
+**Note 1: To use compatibility packs and/or modded eboots you need to use at least version 2.71 of Repatch (Marked as Pre-Release at this point)**  
+**Note 2: To decrypt an eboot and modules you need to be able to run the encrypted game (Retail or NoNpDRM), if you can't because of FW restrictions, you can use pre-made comp pack that is available on official Comp Pack repository**
+  
+**If you are using Pre-made compatibility pack you downloaded from the internet, you need to do step 1a). If you are decrypting eboot by yourself, do step 1b) instead***  
+1. Decrypt or obtain game's eboot in SELF format:  
+a) If you downloaded comp pack (.ppk) extract it somewhere using any archive tool (winrar, winzip, 7zip and so on).  
+b) If you want to decrypt the eboot yourself, download FAG Dec from [**>>> HERE <<<**](https://github.com/CelesteBlue-dev/PSVita-RE-tools/tree/master/FAGDec), install the vpk on your vita using VITASHELL. Now run FAG Dec, select the desired game using X button and then press X button again on **DECRYPT ALL(DONE)**. Press O to get back to main menu, select **[START]Decrypt modules in list** and then select **START DECRYPT(SELF)** to start decrypting.  
+After it's done decrypting DRM encryption, you can exit the app and copy `ux0:/FAGDec/` directory to your PC.  
+2. Find the proper eboot file in either `/FAGDec/app/GAMEID/` or `/FAGDec/patch/GAMEID/` (depending if you want to mod basegame only or certain patch(which is highly advised to do) and use vita-unmake-fself.exe [**>>> HERE <<<**](https://github.com/CelesteBlue-dev/PSVita-RE-tools/tree/master/vita-unmake-fself) to create eboot.bin.elf file.  
+3. Mod the eboot.bin.elf using hex tool and/or IDA pro.  
+4. Use vita-elf-inject [**>>> HERE <<<**]() to inject back modded `eboot.bin.elf` into original decrypted `eboot.bin` ( `vita-elf-inject.exe eboot.bin eboot.bin.elf` )  
+5. Copy files back to vita to `ux0:/RePatch/GAMEID/` and test/play the game :)
 
 # Obtaining decrypted game assets from NoNpDRM rips THROUGH VITASHELL [decryption on console].
 1. Open VitaShell and update it to latest version possible. 
