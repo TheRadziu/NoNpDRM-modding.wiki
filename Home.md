@@ -19,41 +19,40 @@ NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that
 
 # Rules in modding
 1. There can be **ONLY** decrypted files in `/rePatch/` directory,
-2. Livearea mods are currently not supported (`/sce_sys/` directory),
-3. If a file is not called by game, it won't be loaded (example: `resources_modded_with_nipples.cpk`) so use only original filenames,
-4. If mod requires a certain update, update the game to that version. The Game will not detect the rePatch directory as a valid official patch.
-5. For optimal and most stable experience please stick to this scheme: 
+2. Only two Livearea mods (`/sce_sys/` directory) are currently supported: ChangeInfo and Manuals,
+3. If mod requires a certain update, update the game to that version. The Game will not detect the rePatch directory as a valid official patch.
+4. For optimal and most stable experience please stick to this scheme: 
 * /app/GAMEID - Fully encrypted
 * /patch/GAMEID - If present, fully encrypted
 * /rePatch/GAMEID - Only decrypted AND modded files. Avoid using decrypted and unmodded update files, use untouched and encrypted `/patch/GAMEID` instead  
 * /reAddcont/GAMEID/DLCID - Only decrypted and/or modded DLC files.
+5. You can use either of these partitions to keep RePatch and reAddcont directories: "ux0:" "uma0:", "imc0:", "grw0:", "xmc0:"  
+Note: it will only load files from one device PER GAME, and this is the priority order. So if `ux0:rePatch/GAMEID` is missing, it will load `uma0:rePatch/GAMEID`. A `ux0:rePatch/GAMEID` will prevent uma0:rePatch/GAMEID  
+ 
 
 # Using RePatch plugin to mod encrypted games
 1. Download latest RePatch plugin from [**>>> HERE <<<**](https://github.com/dots-tb/rePatch-reDux0/releases/latest), transfer it to your vita and add it under *KERNEL section of your config.txt (`ur0:tai/repatch.skprx` or `ux0:tai/repatch.skprx`), then reboot your Console,
-2. Make a new directory on your ux0: `ux0:/rePatch`
-3. In `ux0:/rePatch/` make new directory with GAMEID of the game you want to mod,
-4. In the directory you created (example: `ux0:/rePatch/PCSE00120/`) place decrypted and modded files, remember to exclude sce_sys directory,
+2. Make a new `rePatch` directory on your prefered device(listed in 5th point of Rules in Modding) for example `ux0:/rePatch`
+3. In `/rePatch/` make new directory with GAMEID of the game you want to mod,
+4. In the directory you created (example: `ux0:/rePatch/PCSE00120/`) place decrypted and modded files, remember to exclude param.sfo file from sce_sys directory,
 5. That should be it, now run your game and enjoy the mod you just installed!
 
 # Using RePatch plugin to use decrypted DLCs or mod encrypted DLCs
 1. Download latest RePatch plugin from [**>>> HERE <<<**](https://github.com/dots-tb/rePatch-reDux0/releases/latest), transfer it to your vita and add it under *KERNEL section of your config.txt (`ur0:tai/repatch.skprx` or `ux0:tai/repatch.skprx`), then reboot your Console,  
-2. Make a new directory on your ux0: `ux0:/reAddcont`,
-3. In `ux0:/reAddcont/` make a new directory with GAMEID of a basegame. You should end up with something like `ux0:/reAddcont/GAMEID/` 
+2. Make a new `reAddcont` directory on your prefered device(listed in 5th point of Rules in Modding) for example `ux0:/reAddcont`,
+3. In `/reAddcont/` make a new directory with GAMEID of a basegame. You should end up with something like `ux0:/reAddcont/GAMEID/` 
 4. Inside of that `/GAMEID/` place your directories with decrypted/mai/vitamin/modded DLCs (full or just modded files) using this scheme:
 `ux0:/reAddcont/GAMEID/DLCID/`
-5. Now, depending what DLC mode you gonna use:  
-* **ENCRYPTED ONLY**: That means you have the retail/nonpdrm DLCs installed and you just want to mod them. You can run the game and enjoy modded NoNpDRM/retail DLCs.  
-* **DECRYPTED ONLY**: That means you don't have ANY nonpdrm or retail DLCs installed for this game. For this mode you need to make sure there is no `ux0:/addcont/gameid/` and remove it if present. You can run the game and enjoy the DLCs.  
-* **MIXED**: That means you have both retail/nonpdrm DLCs installed AND mai/vitamin/decrypted DLCs. This DLC mode requires you to install and run `rePatch Addcont Injection Deficiency Supplement` homebrew by dots [**>>> DOWNLOAD HERE <<<**](https://github.com/dots-tb/rePatch-reDux0/releases/latest) with `ux0:/reAddcont/GAMEID/DLCID` directories already present in order to work.   
+5. That should be it, now run your game and enjoy the DLC mods/Decrypted mods you just installed!  
 
-**NOTE: DECRYPTED ONLY AND MIXED DLC MODES ALLOW CUSTOM DLCS. THAT MEANS IF GAME DOESNT HAVE DLCIDS HARDCODED YOU SHOULD BE ABLE TO MAKE NEW DIRECTORY WITH A NEW NAME AND MAKE YOUR OWN CUSTOM DLC(s). GAMES THAT HAS BEEN CONFIRMED TO SUPPORT CUSTOM DLCS ARE:**  
+**NOTE: GAMES THAT HAS BEEN CONFIRMED TO SUPPORT CUSTOM DLCS ARE:**  
 * Toukiden 2  
 * Hyperdimension Neptunia U - Action Unleashed  
 * Taiko no Tatsujin: V Version  
 * More to be added later on  
 
 # Saving memory space while using mods
-If you tested the mod and it works without issues, make sure all modded files in `ux0:/repatch/GAMEID` contain the same amount of data as the original (have similar or bigger file size to the files in `/app/GAMEID` or `/patch/GAMEID`). If they do (in case of undubs for example), simply remove files from `ux0:/app/GAMEID` and/or in `ux0:/patch/GAMEID` that have their counterparts in `ux0:/repatch/GAMEID`. Vita will always load files in `/repatch/` instead of `/app/` or `/patch/` if they are present. This applies only to the files that have been modded.  
+If you tested the mod and it works without issues, make sure all modded files in `/rePatch/GAMEID` contain the same amount of data as the original (have similar or bigger file size to the files in `/app/GAMEID` or `/patch/GAMEID`). If they do (in case of undubs for example), simply remove files from `ux0:/app/GAMEID` and/or in `ux0:/patch/GAMEID` that have their counterparts in `/rePatch/GAMEID`. Vita will always load files in `/rePatch/` instead of `/app/` or `/patch/` if they are present. This applies only to the files that have been modded.  
 **Keep other files and directories like `eboot.bin`,`/sce_modules/` and `/sce_sys/` in `/app/GAMEID/` and/or `/patch/GAMEID/`**
 
 # Eboot modding and/or running 3.65+ games on 3.60 and 3.65. 
@@ -70,7 +69,7 @@ After it's done decrypting DRM encryption, you can exit the app and copy `ux0:/F
 2. Find the proper eboot file in either `/FAGDec/app/GAMEID/` or `/FAGDec/patch/GAMEID/` (depending if you want to mod basegame only or certain patch(which is highly advised to do) and use vita-unmake-fself.exe [**>>> HERE <<<**](https://github.com/CelesteBlue-dev/PSVita-RE-tools/tree/master/vita-unmake-fself) to create eboot.bin.elf file.  
 3. Mod the eboot.bin.elf using hex tool and/or IDA pro.  
 4. Use vita-elf-inject [**>>> HERE <<<**](https://github.com/CelesteBlue-dev/PSVita-RE-tools/tree/master/elf_injector) to inject back modded `eboot.bin.elf` into original decrypted `eboot.bin` ( `vita-elf-inject.exe eboot.bin eboot.bin.elf` )  
-5. Copy files back to vita to `ux0:/RePatch/GAMEID/` and test/play the game :)
+5. Copy files back to vita to `/RePatch/GAMEID/` and test/play the game :)
 
 # Obtaining decrypted game assets from NoNpDRM rips THROUGH VITASHELL [decryption on console].
 1. Open VitaShell and update it to latest version possible. 
