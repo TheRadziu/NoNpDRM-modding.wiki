@@ -14,7 +14,7 @@ NoNpDRM rips are basically 1:1 unmodified and encrypted files and thanks to that
 **05.09.2018 - Updated Eboot modding tutorial with new, easier and open source workflow :D**
 
 # Requirements
-* Vita with henkaku or ENSO installed (3.60,3.65,3.68)
+* Vita with henkaku installed and running,
 * RePatch Plugin by Dots.
 
 # Rules in modding
